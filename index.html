@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#11111b">
+    <meta name="description" content="A live, beautifully animated calculator for your everyday calculations.">
+    <title>Orbit — Live Calculator</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="page-shell">
+        <div class="ambient ambient-one" aria-hidden="true"></div>
+        <div class="ambient ambient-two" aria-hidden="true"></div>
+
+        <header class="topbar">
+            <a class="brand" href="#" aria-label="Orbit calculator home">
+                <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+                <span>orbit<span class="brand-period">.</span></span>
+            </a>
+            <div class="live-indicator"><span class="live-dot"></span> LIVE CALCULATOR</div>
+        </header>
+
+        <section class="calculator-layout" aria-label="Calculator">
+            <div class="intro">
+                <p class="eyebrow"><span class="eyebrow-line"></span> A little clarity, in real time</p>
+                <h1>Numbers<br>in <span>motion.</span></h1>
+                <p class="intro-copy">A calmer way to work things out.<br>Type, tap, and watch it add up.</p>
+                <div class="orbit-art" aria-hidden="true">
+                    <div class="orbit-ring ring-one"></div>
+                    <div class="orbit-ring ring-two"></div>
+                    <div class="orbit-core"></div>
+                    <div class="orbit-satellite"></div>
+                    <div class="orbit-spark spark-one"></div>
+                    <div class="orbit-spark spark-two"></div>
+                </div>
+                <div class="keyboard-hint"><kbd>⌨</kbd><span>Works with your keyboard, too</span></div>
+            </div>
+
+            <section class="calculator-card" aria-label="Orbit calculator">
+                <div class="card-topline">
+                    <span class="card-label">QUICK CALCULATOR</span>
+                    <button class="history-toggle" type="button" aria-label="Clear calculation history" title="Clear history">
+                        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4.2 6.2h11.6M8 6.2V4.5h4v1.7m2.5 0-.7 9.1H6.2l-.7-9.1M8.2 8.6v4.5m3.6-4.5v4.5"/></svg>
+                    </button>
+                </div>
+
+                <div class="display" aria-live="polite" aria-atomic="true">
+                    <div class="expression" id="expression">Ready when you are</div>
+                    <div class="result" id="result">0</div>
+                    <div class="preview" id="preview" aria-hidden="true"></div>
+                </div>
+
+                <div class="keypad" role="group" aria-label="Calculator keys">
+                    <button class="key key-utility" type="button" data-action="clear" aria-label="All clear">AC</button>
+                    <button class="key key-utility" type="button" data-action="sign" aria-label="Change sign">±</button>
+                    <button class="key key-utility" type="button" data-action="percent" aria-label="Percent">%</button>
+                    <button class="key key-operator" type="button" data-operator="/" aria-label="Divide">÷</button>
+
+                    <button class="key" type="button" data-number="7">7</button>
+                    <button class="key" type="button" data-number="8">8</button>
+                    <button class="key" type="button" data-number="9">9</button>
+                    <button class="key key-operator" type="button" data-operator="*" aria-label="Multiply">×</button>
+
+                    <button class="key" type="button" data-number="4">4</button>
+                    <button class="key" type="button" data-number="5">5</button>
+                    <button class="key" type="button" data-number="6">6</button>
+                    <button class="key key-operator" type="button" data-operator="-" aria-label="Subtract">−</button>
+
+                    <button class="key" type="button" data-number="1">1</button>
+                    <button class="key" type="button" data-number="2">2</button>
+                    <button class="key" type="button" data-number="3">3</button>
+                    <button class="key key-operator" type="button" data-operator="+" aria-label="Add">+</button>
+
+                    <button class="key key-utility" type="button" data-action="delete" aria-label="Delete last digit">⌫</button>
+                    <button class="key" type="button" data-number="0">0</button>
+                    <button class="key" type="button" data-action="decimal" aria-label="Decimal point">.</button>
+                    <button class="key key-equals" type="button" data-action="equals" aria-label="Equals">=</button>
+                </div>
+
+                <div class="card-footer">
+                    <span><span class="footer-dot"></span> Your calculations stay on this device</span>
+                    <span class="footer-shortcut">ESC <span>to clear</span></span>
+                </div>
+            </section>
+        </section>
+
+        <footer class="page-footer">
+            <span>MADE FOR THE MOMENT</span>
+            <span class="footer-center"><i></i> A little less mental math.</span>
+            <span>01 — ∞</span>
+        </footer>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
